@@ -2,13 +2,19 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>My Project</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bitcoin Calculator</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <p>This is a starter project by Nuzalds.</p>
-  <button onclick="sayHi()">Click me</button>
+  <div class="container">
+    <h1>Bitcoin Calculator</h1>
+    <p>Enter how much you want to invest in BRL:</p>
+    <input type="number" id="brlInput" placeholder="R$">
+    <button onclick="calculate()">Calculate</button>
+    <div id="result"></div>
+  </div>
+  
   <script src="script.js"></script>
 </body>
 </html>
