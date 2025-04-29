@@ -6,10 +6,10 @@ async function calculate() {
   }
 
   try {
-    // Faz a requisição para a API do CoinDesk para obter o preço do Bitcoin em BRL
-    const res = await fetch('https://api.coindesk.com/v1/bpi/currentprice/BRL.json');
+    // Faz a requisição para a API do CoinGecko para obter o preço do Bitcoin em BRL
+    const res = await fetch('https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=brl');
     const data = await res.json();
-    const btcPrice = data.bpi.BRL.rate_float;
+    const btcPrice = data.bitcoin.brl;
 
     // Calcula a quantidade de Bitcoin que o valor em BRL corresponde
     const bitcoins = brl / btcPrice;
