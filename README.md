@@ -2,7 +2,7 @@
 
 A simple and responsive Bitcoin calculator that allows you to calculate how much Bitcoin (BTC) you can buy with your BRL (Brazilian Real) in real-time.
 
-This project is built with **HTML**, **CSS**, and **JavaScript**. It fetches live Bitcoin prices via the **CoinDesk API**.
+This project is built with **HTML**, **CSS**, and **JavaScript**. It fetches live Bitcoin prices via the **CoinGecko API**.
 
 ## Features
 
@@ -25,11 +25,13 @@ This project is built with **HTML**, **CSS**, and **JavaScript**. It fetches liv
 
 ## Live Demo
 
-You can test the project by opening the `index.html` file in your browser.
+This project will be published on GitHub Pages. The link will be added here once it is live.
+
+You can test the project in the meantime by opening the `index.html` file in your browser.
 
 ---
 
 > Made with passion by **Nuzalds**  
-> Connect with me on [LinkedIn](https://www.linkedin.com/in/vanuza-santos-51523721?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
+> Connect with me on [LinkedIn](https://www.linkedin.com/in/vanuza-santos-51523721)
 
 
